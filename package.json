@@ -1,0 +1,11 @@
+{
+  "name": "assignment-1-minimal-backend",
+  "version": "1.0.0",
+  "description": "The smallest possible backend with two JSON endpoints built with native Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
